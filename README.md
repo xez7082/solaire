@@ -1,5 +1,7 @@
 # ☀️ Solaire Card (HACS)
 
+[![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
+
 Une carte Home Assistant personnalisée pour la gestion de l'énergie solaire, avec un design néon "Cyber" et un éditeur visuel intégré. Cette carte permet de centraliser vos flux photovoltaïques, vos batteries et votre consommation réseau.
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
