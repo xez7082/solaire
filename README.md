@@ -8,6 +8,10 @@
 
 *Anciennement « Solaire Card ».*
 
+<img src="img/apercu.jpg" alt="Une maison dessinée avec les mesures des panneaux, de la batterie et du réseau" width="100%" />
+
+*Un exemple : choisissez votre image de fond, puis placez vos mesures dessus. Données de démonstration.*
+
 Une carte Home Assistant personnalisée pour la gestion de l'énergie solaire, avec un design néon "Cyber" et un éditeur visuel intégré. Cette carte permet de centraliser vos flux photovoltaïques, vos batteries et votre consommation réseau.
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
