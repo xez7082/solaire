@@ -182,3 +182,11 @@
   if (!customElements.get("solaire-card-editor")) customElements.define("solaire-card-editor", SolaireCardEditor);
   if (!customElements.get("solaire-card")) customElements.define("solaire-card", SolaireCard);
 })();
+
+window.customCards = window.customCards || [];
+if (!window.customCards.some(c => c.type === "solaire-card")) window.customCards.push({
+  type: "solaire-card",
+  name: "Nexus Solaire Image",
+  description: "Vos mesures solaires placées sur votre propre image",
+  preview: false
+});
