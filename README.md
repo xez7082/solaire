@@ -1,8 +1,10 @@
-# ☀️ Solaire Card (HACS)
+# 🖼️ Nexus Solaire Image
 
 [![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
 
 > 💬 **Une question, une idée, un bug ?** Rejoignez le Discord Nexus : https://discord.gg/KV7V337FuM
+
+*Anciennement « Solaire Card ».*
 
 Une carte Home Assistant personnalisée pour la gestion de l'énergie solaire, avec un design néon "Cyber" et un éditeur visuel intégré. Cette carte permet de centraliser vos flux photovoltaïques, vos batteries et votre consommation réseau.
 
