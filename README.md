@@ -11,7 +11,6 @@
 Une carte Home Assistant personnalisée pour la gestion de l'énergie solaire, avec un design néon "Cyber" et un éditeur visuel intégré. Cette carte permet de centraliser vos flux photovoltaïques, vos batteries et votre consommation réseau.
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 
 ## ✨ Caractéristiques
 - **Éditeur Visuel** : Plus besoin de modifier le YAML pour changer vos capteurs ou vos couleurs.
